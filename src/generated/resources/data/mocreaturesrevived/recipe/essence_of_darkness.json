@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "minecraft:ender_pearl"
+    },
+    "Y": {
+      "item": "mocreaturesrevived:heartdarkness"
+    },
+    "Z": {
+      "item": "minecraft:glass_bottle"
+    }
+  },
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:essencedarkness"
+  }
+}

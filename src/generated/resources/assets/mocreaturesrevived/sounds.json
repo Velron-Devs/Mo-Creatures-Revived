@@ -1,0 +1,950 @@
+{
+  "appear": {
+    "sounds": [
+      "mocreaturesrevived:appear"
+    ]
+  },
+  "appearmagic": {
+    "sounds": [
+      "mocreaturesrevived:appearmagic"
+    ]
+  },
+  "armoroff": {
+    "sounds": [
+      "mocreaturesrevived:armoroff"
+    ]
+  },
+  "armorput": {
+    "sounds": [
+      "mocreaturesrevived:armorput"
+    ]
+  },
+  "beardeath": {
+    "sounds": [
+      "mocreaturesrevived:beardeath"
+    ]
+  },
+  "beargrunt": {
+    "sounds": [
+      "mocreaturesrevived:beargrunt1",
+      "mocreaturesrevived:beargrunt2",
+      "mocreaturesrevived:beargrunt3",
+      "mocreaturesrevived:beargrunt4",
+      "mocreaturesrevived:beargrunt5"
+    ]
+  },
+  "bearhurt": {
+    "sounds": [
+      "mocreaturesrevived:bearhurt1",
+      "mocreaturesrevived:bearhurt2"
+    ]
+  },
+  "bee": {
+    "sounds": [
+      "mocreaturesrevived:bee1",
+      "mocreaturesrevived:bee2",
+      "mocreaturesrevived:bee3"
+    ]
+  },
+  "beeupset": {
+    "sounds": [
+      "mocreaturesrevived:beeupset"
+    ]
+  },
+  "birdblack": {
+    "sounds": [
+      "mocreaturesrevived:birdblack1",
+      "mocreaturesrevived:birdblack2",
+      "mocreaturesrevived:birdblack3"
+    ]
+  },
+  "birdblue": {
+    "sounds": [
+      "mocreaturesrevived:birdblue1",
+      "mocreaturesrevived:birdblue2",
+      "mocreaturesrevived:birdblue3",
+      "mocreaturesrevived:birdblue4"
+    ]
+  },
+  "birdgreen": {
+    "sounds": [
+      "mocreaturesrevived:birdgreen1",
+      "mocreaturesrevived:birdgreen2",
+      "mocreaturesrevived:birdgreen3"
+    ]
+  },
+  "birdred": {
+    "sounds": [
+      "mocreaturesrevived:birdred1",
+      "mocreaturesrevived:birdred2",
+      "mocreaturesrevived:birdred3",
+      "mocreaturesrevived:birdred4",
+      "mocreaturesrevived:birdred5"
+    ]
+  },
+  "birdwhite": {
+    "sounds": [
+      "mocreaturesrevived:birdwhite"
+    ]
+  },
+  "birdyellow": {
+    "sounds": [
+      "mocreaturesrevived:birdyellow1",
+      "mocreaturesrevived:birdyellow2",
+      "mocreaturesrevived:birdyellow3",
+      "mocreaturesrevived:birdyellow4",
+      "mocreaturesrevived:birdyellow5"
+    ]
+  },
+  "cricket": {
+    "sounds": [
+      "mocreaturesrevived:cricket"
+    ]
+  },
+  "cricketfly": {
+    "sounds": [
+      "mocreaturesrevived:cricketfly"
+    ]
+  },
+  "crocdying": {
+    "sounds": [
+      "mocreaturesrevived:crocdying"
+    ]
+  },
+  "crocgrunt": {
+    "sounds": [
+      "mocreaturesrevived:crocgrunt1",
+      "mocreaturesrevived:crocgrunt2",
+      "mocreaturesrevived:crocgrunt3"
+    ]
+  },
+  "crochurt": {
+    "sounds": [
+      "mocreaturesrevived:crochurt1",
+      "mocreaturesrevived:crochurt2",
+      "mocreaturesrevived:crochurt3"
+    ]
+  },
+  "crocjawsnap": {
+    "sounds": [
+      "mocreaturesrevived:crocjawsnap1",
+      "mocreaturesrevived:crocjawsnap2"
+    ]
+  },
+  "crocresting": {
+    "sounds": [
+      "mocreaturesrevived:crocresting1",
+      "mocreaturesrevived:crocresting2"
+    ]
+  },
+  "crocroll": {
+    "sounds": [
+      "mocreaturesrevived:crocroll"
+    ]
+  },
+  "cub": {
+    "sounds": [
+      "mocreaturesrevived:cub"
+    ]
+  },
+  "cubdying": {
+    "sounds": [
+      "mocreaturesrevived:cubdying"
+    ]
+  },
+  "cubgrunt": {
+    "sounds": [
+      "mocreaturesrevived:cubgrunt1",
+      "mocreaturesrevived:cubgrunt2",
+      "mocreaturesrevived:cubgrunt3",
+      "mocreaturesrevived:cubgrunt4",
+      "mocreaturesrevived:cubgrunt5"
+    ]
+  },
+  "cubhurt": {
+    "sounds": [
+      "mocreaturesrevived:cubhurt1",
+      "mocreaturesrevived:cubhurt2",
+      "mocreaturesrevived:cubhurt3"
+    ]
+  },
+  "deerbgrunt": {
+    "sounds": [
+      "mocreaturesrevived:deerbgrunt"
+    ]
+  },
+  "deerdying": {
+    "sounds": [
+      "mocreaturesrevived:deerdying"
+    ]
+  },
+  "deerfgrunt": {
+    "sounds": [
+      "mocreaturesrevived:deerfgrunt"
+    ]
+  },
+  "deerhurt": {
+    "sounds": [
+      "mocreaturesrevived:deerhurt"
+    ]
+  },
+  "destroy": {
+    "sounds": [
+      "mocreaturesrevived:destroy"
+    ]
+  },
+  "dolphin": {
+    "sounds": [
+      "mocreaturesrevived:dolphin1",
+      "mocreaturesrevived:dolphin2",
+      "mocreaturesrevived:dolphin3",
+      "mocreaturesrevived:dolphin4",
+      "mocreaturesrevived:dolphin5",
+      "mocreaturesrevived:dolphin6"
+    ]
+  },
+  "dolphindying": {
+    "sounds": [
+      "mocreaturesrevived:dolphindying1",
+      "mocreaturesrevived:dolphindying2",
+      "mocreaturesrevived:dolphindying3"
+    ]
+  },
+  "dolphinhurt": {
+    "sounds": [
+      "mocreaturesrevived:dolphinhurt1",
+      "mocreaturesrevived:dolphinhurt2"
+    ]
+  },
+  "dolphinupset": {
+    "sounds": [
+      "mocreaturesrevived:dolphinupset"
+    ]
+  },
+  "donkeydying": {
+    "sounds": [
+      "mocreaturesrevived:donkeydying"
+    ]
+  },
+  "donkeygrunt": {
+    "sounds": [
+      "mocreaturesrevived:donkeygrunt1",
+      "mocreaturesrevived:donkeygrunt2"
+    ]
+  },
+  "donkeyhurt": {
+    "sounds": [
+      "mocreaturesrevived:donkeyhurt"
+    ]
+  },
+  "dragonfly": {
+    "sounds": [
+      "mocreaturesrevived:dragonfly"
+    ]
+  },
+  "drinking": {
+    "sounds": [
+      "mocreaturesrevived:drinking"
+    ]
+  },
+  "duck": {
+    "sounds": [
+      "mocreaturesrevived:duck1",
+      "mocreaturesrevived:duck2",
+      "mocreaturesrevived:duck3"
+    ]
+  },
+  "duckhurt": {
+    "sounds": [
+      "mocreaturesrevived:duckhurt1",
+      "mocreaturesrevived:duckhurt2"
+    ]
+  },
+  "duckplop": {
+    "sounds": [
+      "mocreaturesrevived:duckplop"
+    ]
+  },
+  "eating": {
+    "sounds": [
+      "mocreaturesrevived:eating"
+    ]
+  },
+  "eggvendorvoice": {
+    "sounds": [
+      {
+        "name": "mocreaturesrevived:echo_voice",
+        "stream": true
+      }
+    ]
+  },
+  "elephantcalf": {
+    "sounds": [
+      "mocreaturesrevived:elephantcalf1",
+      "mocreaturesrevived:elephantcalf2"
+    ]
+  },
+  "elephantdying": {
+    "sounds": [
+      "mocreaturesrevived:elephantdying"
+    ]
+  },
+  "elephantgrunt": {
+    "sounds": [
+      "mocreaturesrevived:elephantgrunt1",
+      "mocreaturesrevived:elephantgrunt2",
+      "mocreaturesrevived:elephantgrunt3",
+      "mocreaturesrevived:elephantgrunt4",
+      "mocreaturesrevived:elephantgrunt5",
+      "mocreaturesrevived:elephantgrunt6",
+      "mocreaturesrevived:elephantgrunt7",
+      "mocreaturesrevived:elephantgrunt8"
+    ]
+  },
+  "elephanthurt": {
+    "sounds": [
+      "mocreaturesrevived:elephanthurt1",
+      "mocreaturesrevived:elephanthurt2"
+    ]
+  },
+  "firefly": {
+    "sounds": [
+      "mocreaturesrevived:firefly"
+    ]
+  },
+  "fly": {
+    "sounds": [
+      "mocreaturesrevived:fly"
+    ]
+  },
+  "foxcall": {
+    "sounds": [
+      "mocreaturesrevived:foxcall1",
+      "mocreaturesrevived:foxcall2",
+      "mocreaturesrevived:foxcall3",
+      "mocreaturesrevived:foxcall4",
+      "mocreaturesrevived:foxcall5"
+    ]
+  },
+  "foxdying": {
+    "sounds": [
+      "mocreaturesrevived:foxdying"
+    ]
+  },
+  "foxhurt": {
+    "sounds": [
+      "mocreaturesrevived:foxhurt1",
+      "mocreaturesrevived:foxhurt2"
+    ]
+  },
+  "goatdigg": {
+    "sounds": [
+      "mocreaturesrevived:goatdigg"
+    ]
+  },
+  "goatdying": {
+    "sounds": [
+      "mocreaturesrevived:goatdying"
+    ]
+  },
+  "goateating": {
+    "sounds": [
+      "mocreaturesrevived:goateating"
+    ]
+  },
+  "goatfemale": {
+    "sounds": [
+      "mocreaturesrevived:goatfemale"
+    ]
+  },
+  "goatgrunt": {
+    "sounds": [
+      "mocreaturesrevived:goatgrunt"
+    ]
+  },
+  "goathurt": {
+    "sounds": [
+      "mocreaturesrevived:goathurt"
+    ]
+  },
+  "goatkid": {
+    "sounds": [
+      "mocreaturesrevived:goatkid"
+    ]
+  },
+  "goatsmack": {
+    "sounds": [
+      "mocreaturesrevived:goatsmack"
+    ]
+  },
+  "golemattach": {
+    "sounds": [
+      "mocreaturesrevived:golemattach"
+    ]
+  },
+  "golemdying": {
+    "sounds": [
+      "mocreaturesrevived:golemdying"
+    ]
+  },
+  "golemexplode": {
+    "sounds": [
+      "mocreaturesrevived:golemexplode"
+    ]
+  },
+  "golemgrunt": {
+    "sounds": [
+      "mocreaturesrevived:golemgrunt1",
+      "mocreaturesrevived:golemgrunt2"
+    ]
+  },
+  "golemhurt": {
+    "sounds": [
+      "mocreaturesrevived:golemhurt"
+    ]
+  },
+  "golemshoot": {
+    "sounds": [
+      "mocreaturesrevived:golemshoot1",
+      "mocreaturesrevived:golemshoot2"
+    ]
+  },
+  "golemwalk": {
+    "sounds": [
+      "mocreaturesrevived:golemwalk"
+    ]
+  },
+  "horsedying": {
+    "sounds": [
+      "mocreaturesrevived:horsedying"
+    ]
+  },
+  "horsedyingghost": {
+    "sounds": [
+      "mocreaturesrevived:horsedyingghost"
+    ]
+  },
+  "horsedyingundead": {
+    "sounds": [
+      "mocreaturesrevived:horsedyingundead"
+    ]
+  },
+  "horsegrunt": {
+    "sounds": [
+      "mocreaturesrevived:horsegrunt1",
+      "mocreaturesrevived:horsegrunt2",
+      "mocreaturesrevived:horsegrunt3"
+    ]
+  },
+  "horsegruntghost": {
+    "sounds": [
+      "mocreaturesrevived:horsegruntghost1",
+      "mocreaturesrevived:horsegruntghost2",
+      "mocreaturesrevived:horsegruntghost3"
+    ]
+  },
+  "horsegruntundead": {
+    "sounds": [
+      "mocreaturesrevived:horsegruntundead1",
+      "mocreaturesrevived:horsegruntundead2"
+    ]
+  },
+  "horsehurt": {
+    "sounds": [
+      "mocreaturesrevived:horsehurt1",
+      "mocreaturesrevived:horsehurt2"
+    ]
+  },
+  "horsehurtghost": {
+    "sounds": [
+      "mocreaturesrevived:horsehurtghost"
+    ]
+  },
+  "horsehurtundead": {
+    "sounds": [
+      "mocreaturesrevived:horsehurtundead"
+    ]
+  },
+  "horsemad": {
+    "sounds": [
+      "mocreaturesrevived:horsemad"
+    ]
+  },
+  "horsemadghost": {
+    "sounds": [
+      "mocreaturesrevived:horsemadghost"
+    ]
+  },
+  "horsemadundead": {
+    "sounds": [
+      "mocreaturesrevived:horsemadundead"
+    ]
+  },
+  "kittendying": {
+    "sounds": [
+      "mocreaturesrevived:kittendying"
+    ]
+  },
+  "kittengrunt": {
+    "sounds": [
+      "mocreaturesrevived:kittengrunt"
+    ]
+  },
+  "kittenhurt": {
+    "sounds": [
+      "mocreaturesrevived:kittenhurt1",
+      "mocreaturesrevived:kittenhurt2"
+    ]
+  },
+  "kittydying": {
+    "sounds": [
+      "mocreaturesrevived:kittydying1",
+      "mocreaturesrevived:kittydying2"
+    ]
+  },
+  "kittyeatingf": {
+    "sounds": [
+      "mocreaturesrevived:kittyeatingf"
+    ]
+  },
+  "kittyeatingm": {
+    "sounds": [
+      "mocreaturesrevived:kittyeatingm"
+    ]
+  },
+  "kittyfood": {
+    "sounds": [
+      "mocreaturesrevived:kittyfood1",
+      "mocreaturesrevived:kittyfood2",
+      "mocreaturesrevived:kittyfood3",
+      "mocreaturesrevived:kittyfood4"
+    ]
+  },
+  "kittygrunt": {
+    "sounds": [
+      "mocreaturesrevived:kittygrunt1",
+      "mocreaturesrevived:kittygrunt2"
+    ]
+  },
+  "kittyhurt": {
+    "sounds": [
+      "mocreaturesrevived:kittyhurt1",
+      "mocreaturesrevived:kittyhurt2",
+      "mocreaturesrevived:kittyhurt3"
+    ]
+  },
+  "kittypurr": {
+    "sounds": [
+      "mocreaturesrevived:kittypurr1",
+      "mocreaturesrevived:kittypurr2"
+    ]
+  },
+  "kittytrapped": {
+    "sounds": [
+      "mocreaturesrevived:kittytrapped"
+    ]
+  },
+  "kittyupset": {
+    "sounds": [
+      "mocreaturesrevived:kittyupset1",
+      "mocreaturesrevived:kittyupset2",
+      "mocreaturesrevived:kittyupset3"
+    ]
+  },
+  "liondeath": {
+    "sounds": [
+      "mocreaturesrevived:liondeath"
+    ]
+  },
+  "liongrunt": {
+    "sounds": [
+      "mocreaturesrevived:liongrunt1",
+      "mocreaturesrevived:liongrunt2",
+      "mocreaturesrevived:liongrunt3"
+    ]
+  },
+  "lionhurt": {
+    "sounds": [
+      "mocreaturesrevived:lionhurt1",
+      "mocreaturesrevived:lionhurt2",
+      "mocreaturesrevived:lionhurt3",
+      "mocreaturesrevived:lionhurt4"
+    ]
+  },
+  "micedying": {
+    "sounds": [
+      "mocreaturesrevived:micedying1",
+      "mocreaturesrevived:micedying2"
+    ]
+  },
+  "micegrunt": {
+    "sounds": [
+      "mocreaturesrevived:micegrunt1",
+      "mocreaturesrevived:micegrunt2",
+      "mocreaturesrevived:micegrunt3"
+    ]
+  },
+  "micehurt": {
+    "sounds": [
+      "mocreaturesrevived:micehurt1",
+      "mocreaturesrevived:micehurt2",
+      "mocreaturesrevived:micehurt3"
+    ]
+  },
+  "ogre": {
+    "sounds": [
+      "mocreaturesrevived:ogre1",
+      "mocreaturesrevived:ogre2",
+      "mocreaturesrevived:ogre3"
+    ]
+  },
+  "ogredying": {
+    "sounds": [
+      "mocreaturesrevived:ogredying"
+    ]
+  },
+  "ogrehurt": {
+    "sounds": [
+      "mocreaturesrevived:ogrehurt"
+    ]
+  },
+  "ostrichchick": {
+    "sounds": [
+      "mocreaturesrevived:ostrichchick"
+    ]
+  },
+  "ostrichdying": {
+    "sounds": [
+      "mocreaturesrevived:ostrichdying"
+    ]
+  },
+  "ostrichgrunt": {
+    "sounds": [
+      "mocreaturesrevived:ostrichgrunt1",
+      "mocreaturesrevived:ostrichgrunt2"
+    ]
+  },
+  "ostrichhurt": {
+    "sounds": [
+      "mocreaturesrevived:ostrichhurt1",
+      "mocreaturesrevived:ostrichhurt2"
+    ]
+  },
+  "pegasus": {
+    "sounds": [
+      "mocreaturesrevived:pegasus"
+    ]
+  },
+  "pouringfood": {
+    "sounds": [
+      "mocreaturesrevived:pouringfood"
+    ]
+  },
+  "pouringmilk": {
+    "sounds": [
+      "mocreaturesrevived:pouringmilk"
+    ]
+  },
+  "rabbitdeath": {
+    "sounds": [
+      "mocreaturesrevived:rabbitdeath"
+    ]
+  },
+  "rabbithurt": {
+    "sounds": [
+      "mocreaturesrevived:rabbithurt1",
+      "mocreaturesrevived:rabbithurt2"
+    ]
+  },
+  "rabbitland": {
+    "sounds": [
+      "mocreaturesrevived:rabbitland"
+    ]
+  },
+  "rabbitlift": {
+    "sounds": [
+      "mocreaturesrevived:rabbitlift"
+    ]
+  },
+  "raccoondying": {
+    "sounds": [
+      "mocreaturesrevived:raccoondying"
+    ]
+  },
+  "raccoongrunt": {
+    "sounds": [
+      "mocreaturesrevived:raccoongrunt1",
+      "mocreaturesrevived:raccoongrunt2",
+      "mocreaturesrevived:raccoongrunt3",
+      "mocreaturesrevived:raccoongrunt4"
+    ]
+  },
+  "raccoonhurt": {
+    "sounds": [
+      "mocreaturesrevived:raccoonhurt1",
+      "mocreaturesrevived:raccoonhurt2"
+    ]
+  },
+  "ratdying": {
+    "sounds": [
+      "mocreaturesrevived:ratdying"
+    ]
+  },
+  "ratgrunt": {
+    "sounds": [
+      "mocreaturesrevived:ratgrunt1",
+      "mocreaturesrevived:ratgrunt2",
+      "mocreaturesrevived:ratgrunt3",
+      "mocreaturesrevived:ratgrunt4"
+    ]
+  },
+  "rathurt": {
+    "sounds": [
+      "mocreaturesrevived:rathurt1",
+      "mocreaturesrevived:rathurt2"
+    ]
+  },
+  "roping": {
+    "sounds": [
+      "mocreaturesrevived:roping"
+    ]
+  },
+  "scorpionclaw": {
+    "sounds": [
+      "mocreaturesrevived:scorpionclaw"
+    ]
+  },
+  "scorpiondying": {
+    "sounds": [
+      "mocreaturesrevived:scorpiondying"
+    ]
+  },
+  "scorpiongrunt": {
+    "sounds": [
+      "mocreaturesrevived:scorpiongrunt1",
+      "mocreaturesrevived:scorpiongrunt2",
+      "mocreaturesrevived:scorpiongrunt3",
+      "mocreaturesrevived:scorpiongrunt4"
+    ]
+  },
+  "scorpionhurt": {
+    "sounds": [
+      "mocreaturesrevived:scorpionhurt"
+    ]
+  },
+  "scorpionsting": {
+    "sounds": [
+      "mocreaturesrevived:scorpionsting1",
+      "mocreaturesrevived:scorpionsting2"
+    ]
+  },
+  "shuffling": {
+    "sounds": [
+      {
+        "name": "mocreaturesrevived:music/shuffling",
+        "stream": true
+      }
+    ]
+  },
+  "snakedying": {
+    "sounds": [
+      "mocreaturesrevived:snakedying"
+    ]
+  },
+  "snakehiss": {
+    "sounds": [
+      "mocreaturesrevived:snakehiss1",
+      "mocreaturesrevived:snakehiss2"
+    ]
+  },
+  "snakehurt": {
+    "sounds": [
+      "mocreaturesrevived:snakehurt"
+    ]
+  },
+  "snakerattle": {
+    "sounds": [
+      "mocreaturesrevived:snakerattle1",
+      "mocreaturesrevived:snakerattle2"
+    ]
+  },
+  "snakesnap": {
+    "sounds": [
+      "mocreaturesrevived:snakesnap"
+    ]
+  },
+  "snakeswim": {
+    "sounds": [
+      "mocreaturesrevived:snakeswim"
+    ]
+  },
+  "snakeupset": {
+    "sounds": [
+      "mocreaturesrevived:snakeupset1",
+      "mocreaturesrevived:snakeupset2"
+    ]
+  },
+  "transform": {
+    "sounds": [
+      "mocreaturesrevived:transform"
+    ]
+  },
+  "turkey": {
+    "sounds": [
+      "mocreaturesrevived:turkey1",
+      "mocreaturesrevived:turkey2"
+    ]
+  },
+  "turkeyhurt": {
+    "sounds": [
+      "mocreaturesrevived:turkeyhurt"
+    ]
+  },
+  "turtledying": {
+    "sounds": [
+      "mocreaturesrevived:turtledying"
+    ]
+  },
+  "turtlehissing": {
+    "sounds": [
+      "mocreaturesrevived:turtlehissing"
+    ]
+  },
+  "turtlehurt": {
+    "sounds": [
+      "mocreaturesrevived:turtlehurt"
+    ]
+  },
+  "vanish": {
+    "sounds": [
+      "mocreaturesrevived:vanish"
+    ]
+  },
+  "werehumandying": {
+    "sounds": [
+      "mocreaturesrevived:werehumandying1",
+      "mocreaturesrevived:werehumandying2"
+    ]
+  },
+  "werehumanhurt": {
+    "sounds": [
+      "mocreaturesrevived:werehumanhurt1",
+      "mocreaturesrevived:werehumanhurt2"
+    ]
+  },
+  "weretransform": {
+    "sounds": [
+      "mocreaturesrevived:weretransform1",
+      "mocreaturesrevived:weretransform2",
+      "mocreaturesrevived:weretransform3"
+    ]
+  },
+  "werewolfdying": {
+    "sounds": [
+      "mocreaturesrevived:werewolfdying1",
+      "mocreaturesrevived:werewolfdying2"
+    ]
+  },
+  "werewolfgrunt": {
+    "sounds": [
+      "mocreaturesrevived:werewolfgrunt1",
+      "mocreaturesrevived:werewolfgrunt2",
+      "mocreaturesrevived:werewolfgrunt3",
+      "mocreaturesrevived:werewolfgrunt4"
+    ]
+  },
+  "werewolfhurt": {
+    "sounds": [
+      "mocreaturesrevived:werewolfhurt1",
+      "mocreaturesrevived:werewolfhurt2"
+    ]
+  },
+  "whip": {
+    "sounds": [
+      "mocreaturesrevived:whip"
+    ]
+  },
+  "wingflap": {
+    "sounds": [
+      "mocreaturesrevived:wingflap"
+    ]
+  },
+  "wolfdeath": {
+    "sounds": [
+      "mocreaturesrevived:wolfdeath"
+    ]
+  },
+  "wolfgrunt": {
+    "sounds": [
+      "mocreaturesrevived:wolfgrunt1",
+      "mocreaturesrevived:wolfgrunt2",
+      "mocreaturesrevived:wolfgrunt3"
+    ]
+  },
+  "wolfhurt": {
+    "sounds": [
+      "mocreaturesrevived:wolfhurt1",
+      "mocreaturesrevived:wolfhurt2"
+    ]
+  },
+  "wraith": {
+    "sounds": [
+      "mocreaturesrevived:wraith1",
+      "mocreaturesrevived:wraith2",
+      "mocreaturesrevived:wraith3"
+    ]
+  },
+  "wraithdying": {
+    "sounds": [
+      "mocreaturesrevived:wraithdying1",
+      "mocreaturesrevived:wraithdying2"
+    ]
+  },
+  "wraithhurt": {
+    "sounds": [
+      "mocreaturesrevived:wraithhurt1",
+      "mocreaturesrevived:wraithhurt2"
+    ]
+  },
+  "wyverndying": {
+    "sounds": [
+      "mocreaturesrevived:wyverndying"
+    ]
+  },
+  "wyverngrunt": {
+    "sounds": [
+      "mocreaturesrevived:wyverngrunt1",
+      "mocreaturesrevived:wyverngrunt2",
+      "mocreaturesrevived:wyverngrunt3",
+      "mocreaturesrevived:wyverngrunt4",
+      "mocreaturesrevived:wyverngrunt5"
+    ]
+  },
+  "wyvernhurt": {
+    "sounds": [
+      "mocreaturesrevived:wyvernhurt1",
+      "mocreaturesrevived:wyvernhurt2"
+    ]
+  },
+  "wyvernpoisoning": {
+    "sounds": [
+      "mocreaturesrevived:wyvernpoisoning"
+    ]
+  },
+  "wyvernwingflap": {
+    "sounds": [
+      "mocreaturesrevived:wyvernwingflap"
+    ]
+  },
+  "zebragrunt": {
+    "sounds": [
+      "mocreaturesrevived:zebragrunt1",
+      "mocreaturesrevived:zebragrunt2"
+    ]
+  },
+  "zebrahurt": {
+    "sounds": [
+      "mocreaturesrevived:zebrahurt"
+    ]
+  }
+}

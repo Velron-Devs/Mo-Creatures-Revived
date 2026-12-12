@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "mocreaturesrevived:kittybed",
+  "key": {
+    "#": {
+      "item": "minecraft:white_wool"
+    },
+    "X": {
+      "item": "minecraft:oak_planks"
+    },
+    "Z": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "#X#",
+    "X X",
+    "# Z"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:kittybed_white"
+  }
+}

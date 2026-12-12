@@ -1,0 +1,11 @@
+{
+  "cost": {
+    "count": 40,
+    "id": "minecraft:emerald"
+  },
+  "max_uses": 1,
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:greenogre_spawn_egg"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "mocreaturesrevived:ratcooked"
+    },
+    "R": {
+      "item": "minecraft:wheat_seeds"
+    },
+    "S": {
+      "item": "minecraft:pumpkin_seeds"
+    },
+    "X": {
+      "item": "minecraft:bread"
+    }
+  },
+  "pattern": [
+    "SX ",
+    "R#R",
+    " X "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:ratburger"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "carvers": {},
+  "downfall": 0.5,
+  "effects": {
+    "fog_color": 3851,
+    "sky_color": 0,
+    "water_color": 4159204,
+    "water_fog_color": 329011
+  },
+  "features": [
+    [],
+    [
+      "mocreaturesrevived:wyvern_water_lake",
+      "mocreaturesrevived:wyvern_lava_lake",
+      "mocreaturesrevived:wyvern_lava_lake_high"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "mocreaturesrevived:wyvern_big_tree",
+      "mocreaturesrevived:wyvern_tall_grass",
+      "mocreaturesrevived:wyvern_brown_mushroom",
+      "mocreaturesrevived:wyvern_red_mushroom",
+      "mocreaturesrevived:wyvern_vines"
+    ],
+    [
+      "mocreaturesrevived:wyvern_portal"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

@@ -1,0 +1,13 @@
+{
+  "cost": {
+    "count": 24,
+    "id": "minecraft:emerald"
+  },
+  "level": 5,
+  "max_uses": 3,
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:amuletfairy"
+  },
+  "xp": 30
+}

@@ -1,0 +1,15 @@
+{
+  "cost": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "extra_cost": {
+    "count": 6,
+    "id": "minecraft:diamond"
+  },
+  "max_uses": 1,
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:wyvern_spawn_egg"
+  }
+}

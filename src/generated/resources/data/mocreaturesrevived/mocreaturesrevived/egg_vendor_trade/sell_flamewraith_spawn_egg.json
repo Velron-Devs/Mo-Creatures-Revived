@@ -1,0 +1,11 @@
+{
+  "cost": {
+    "count": 32,
+    "id": "minecraft:emerald"
+  },
+  "max_uses": 1,
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:flamewraith_spawn_egg"
+  }
+}

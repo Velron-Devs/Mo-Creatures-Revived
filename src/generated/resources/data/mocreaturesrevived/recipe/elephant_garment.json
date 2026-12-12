@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:yellow_wool"
+    },
+    "M": {
+      "item": "mocreaturesrevived:medallion"
+    },
+    "P": {
+      "item": "minecraft:pink_dye"
+    },
+    "R": {
+      "item": "minecraft:red_wool"
+    },
+    "S": {
+      "item": "minecraft:lime_dye"
+    },
+    "X": {
+      "item": "minecraft:blue_wool"
+    },
+    "Y": {
+      "item": "minecraft:yellow_dye"
+    }
+  },
+  "pattern": [
+    "PYS",
+    "RMR",
+    "X#X"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:elephantgarment"
+  }
+}

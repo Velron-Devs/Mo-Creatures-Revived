@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "mocreaturesrevived:essenceundead"
+    },
+    "Y": {
+      "item": "mocreaturesrevived:essencefire"
+    },
+    "Z": {
+      "item": "mocreaturesrevived:essencedarkness"
+    }
+  },
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:essencelight"
+  }
+}

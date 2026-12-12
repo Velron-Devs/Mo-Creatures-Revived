@@ -1,0 +1,1061 @@
+{
+  "values": {
+    "mocreaturesrevived:anchovy": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 6,
+      "max_per_chunk": 6,
+      "min_count": 1,
+      "weight": 12
+    },
+    "mocreaturesrevived:angelfish": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 6,
+      "max_per_chunk": 6,
+      "min_count": 1,
+      "weight": 12
+    },
+    "mocreaturesrevived:angler": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean"
+      ],
+      "category": "water_creature",
+      "max_count": 6,
+      "max_per_chunk": 6,
+      "min_count": 1,
+      "weight": 12
+    },
+    "mocreaturesrevived:ant": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland"
+      ],
+      "category": "ambient",
+      "max_count": 4,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 7
+    },
+    "mocreaturesrevived:bass": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 4,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 10
+    },
+    "mocreaturesrevived:bee": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "ambient",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:biggolem": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland"
+      ],
+      "category": "monster",
+      "max_count": 1,
+      "max_per_chunk": 1,
+      "min_count": 1,
+      "weight": 3
+    },
+    "mocreaturesrevived:bird": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 3,
+      "max_per_chunk": 4,
+      "min_count": 2,
+      "weight": 15
+    },
+    "mocreaturesrevived:blackbear": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 3,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:boar": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 2,
+      "weight": 8
+    },
+    "mocreaturesrevived:bunny": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/snowy"
+      ],
+      "category": "creature",
+      "max_count": 3,
+      "max_per_chunk": 4,
+      "min_count": 2,
+      "weight": 8,
+      "wyvern_lair": {
+        "max_count": 3,
+        "min_count": 2,
+        "weight": 6
+      }
+    },
+    "mocreaturesrevived:butterfly": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "ambient",
+      "max_count": 3,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:caveogre": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland",
+        "#mocreaturesrevived:moc_group/dead",
+        "#mocreaturesrevived:moc_group/spooky"
+      ],
+      "category": "monster",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 5
+    },
+    "mocreaturesrevived:clownfish": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean"
+      ],
+      "category": "water_creature",
+      "max_count": 6,
+      "max_per_chunk": 6,
+      "min_count": 1,
+      "weight": 12
+    },
+    "mocreaturesrevived:cod": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 4,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 10
+    },
+    "mocreaturesrevived:crab": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/water"
+      ],
+      "category": "ambient",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:cricket": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp"
+      ],
+      "category": "ambient",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:crocodile": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/swamp"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:deer": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:dolphin": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 4,
+      "max_per_chunk": 3,
+      "min_count": 2,
+      "weight": 6
+    },
+    "mocreaturesrevived:dragonfly": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/beach"
+      ],
+      "category": "ambient",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 6,
+      "wyvern_lair": {
+        "max_count": 3,
+        "min_count": 2,
+        "weight": 8
+      }
+    },
+    "mocreaturesrevived:duck": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:elephant": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/snowy"
+      ],
+      "category": "creature",
+      "max_count": 1,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 4
+    },
+    "mocreaturesrevived:ent": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 4
+    },
+    "mocreaturesrevived:firefly": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp"
+      ],
+      "category": "ambient",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:fireogre": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/nether",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland",
+        "#mocreaturesrevived:moc_group/dead",
+        "#mocreaturesrevived:moc_group/spooky"
+      ],
+      "category": "monster",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:fishy": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 6,
+      "max_per_chunk": 6,
+      "min_count": 1,
+      "weight": 12
+    },
+    "mocreaturesrevived:flamewraith": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/nether",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland",
+        "#mocreaturesrevived:moc_group/dead",
+        "#mocreaturesrevived:moc_group/spooky"
+      ],
+      "category": "monster",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 5
+    },
+    "mocreaturesrevived:fly": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland"
+      ],
+      "category": "ambient",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:fox": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/snowy"
+      ],
+      "category": "creature",
+      "max_count": 1,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:goat": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 3,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:goldfish": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 6,
+      "max_per_chunk": 6,
+      "min_count": 1,
+      "weight": 12
+    },
+    "mocreaturesrevived:greenogre": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland",
+        "#mocreaturesrevived:moc_group/dead",
+        "#mocreaturesrevived:moc_group/spooky"
+      ],
+      "category": "monster",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:grizzlybear": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:hellrat": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/nether",
+        "#mocreaturesrevived:moc_group/dead",
+        "#mocreaturesrevived:moc_group/spooky"
+      ],
+      "category": "monster",
+      "max_count": 4,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:hippotang": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean"
+      ],
+      "category": "water_creature",
+      "max_count": 6,
+      "max_per_chunk": 6,
+      "min_count": 1,
+      "weight": 12
+    },
+    "mocreaturesrevived:horsemob": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/nether",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland",
+        "#mocreaturesrevived:moc_group/dead",
+        "#mocreaturesrevived:moc_group/spooky"
+      ],
+      "category": "monster",
+      "max_count": 3,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:jellyfish": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 4,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:kitty": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:komododragon": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/swamp"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:leopard": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/snowy"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:lion": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:maggot": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp"
+      ],
+      "category": "ambient",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:manderin": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean"
+      ],
+      "category": "water_creature",
+      "max_count": 6,
+      "max_per_chunk": 6,
+      "min_count": 1,
+      "weight": 12
+    },
+    "mocreaturesrevived:mantaray": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/ocean"
+      ],
+      "category": "water_creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 10
+    },
+    "mocreaturesrevived:manticore": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland",
+        "#mocreaturesrevived:moc_group/nether",
+        "#mocreaturesrevived:moc_group/dead",
+        "#mocreaturesrevived:moc_group/spooky"
+      ],
+      "category": "monster",
+      "max_count": 3,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:minigolem": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland"
+      ],
+      "category": "monster",
+      "max_count": 3,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:mole": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 7
+    },
+    "mocreaturesrevived:mouse": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 7
+    },
+    "mocreaturesrevived:ostrich": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 1,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 4
+    },
+    "mocreaturesrevived:pandabear": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 3,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:panther": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mountain"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:piranha": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 3,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 4
+    },
+    "mocreaturesrevived:raccoon": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:rat": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland"
+      ],
+      "category": "monster",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 7
+    },
+    "mocreaturesrevived:roach": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp"
+      ],
+      "category": "ambient",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:salmon": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/beach",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 4,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 10
+    },
+    "mocreaturesrevived:scorpion": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/nether",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland"
+      ],
+      "category": "monster",
+      "max_count": 3,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:shark": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/ocean",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:silverskeleton": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland",
+        "#mocreaturesrevived:moc_group/dead",
+        "#mocreaturesrevived:moc_group/spooky"
+      ],
+      "category": "monster",
+      "max_count": 4,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:snail": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "ambient",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 7
+    },
+    "mocreaturesrevived:snake": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8,
+      "wyvern_lair": {
+        "max_count": 2,
+        "min_count": 1,
+        "weight": 6
+      }
+    },
+    "mocreaturesrevived:stingray": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/water",
+        "#mocreaturesrevived:moc_group/river"
+      ],
+      "category": "water_creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 10
+    },
+    "mocreaturesrevived:tiger": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:turkey": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 2,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:turtle": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/swamp"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:werewolf": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland"
+      ],
+      "category": "monster",
+      "max_count": 4,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:wildhorse": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains"
+      ],
+      "category": "creature",
+      "max_count": 4,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:wildpolarbear": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/snowy"
+      ],
+      "category": "creature",
+      "max_count": 2,
+      "max_per_chunk": 4,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:wraith": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland",
+        "#mocreaturesrevived:moc_group/dead",
+        "#mocreaturesrevived:moc_group/spooky"
+      ],
+      "category": "monster",
+      "max_count": 4,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 6
+    },
+    "mocreaturesrevived:wwolf": {
+      "biomes": [
+        "#mocreaturesrevived:moc_group/sandy",
+        "#mocreaturesrevived:moc_group/forest",
+        "#mocreaturesrevived:moc_group/snowy",
+        "#mocreaturesrevived:moc_group/jungle",
+        "#mocreaturesrevived:moc_group/hills",
+        "#mocreaturesrevived:moc_group/mesa",
+        "#mocreaturesrevived:moc_group/mountain",
+        "#mocreaturesrevived:moc_group/plains",
+        "#mocreaturesrevived:moc_group/swamp",
+        "#mocreaturesrevived:moc_group/wasteland"
+      ],
+      "category": "monster",
+      "max_count": 3,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8
+    },
+    "mocreaturesrevived:wyvern": {
+      "category": "creature",
+      "max_count": 3,
+      "max_per_chunk": 3,
+      "min_count": 1,
+      "weight": 8,
+      "wyvern_lair": {
+        "max_count": 4,
+        "min_count": 1,
+        "weight": 10
+      }
+    }
+  }
+}

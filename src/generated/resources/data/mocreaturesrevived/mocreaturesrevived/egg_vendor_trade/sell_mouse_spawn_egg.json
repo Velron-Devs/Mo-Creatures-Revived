@@ -1,0 +1,10 @@
+{
+  "cost": {
+    "count": 4,
+    "id": "minecraft:emerald"
+  },
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:mouse_spawn_egg"
+  }
+}

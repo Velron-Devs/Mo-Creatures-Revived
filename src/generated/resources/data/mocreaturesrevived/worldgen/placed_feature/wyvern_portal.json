@@ -1,0 +1,8 @@
+{
+  "feature": "mocreaturesrevived:wyvern_portal",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "mocreaturesrevived:scrolloffreedom",
+  "ingredients": [
+    {
+      "item": "mocreaturesrevived:scrollofsale"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mocreaturesrevived:scrolloffreedom"
+  }
+}

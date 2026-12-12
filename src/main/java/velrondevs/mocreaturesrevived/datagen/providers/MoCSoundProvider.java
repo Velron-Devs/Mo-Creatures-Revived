@@ -1,0 +1,198 @@
+package velrondevs.mocreaturesrevived.datagen.providers;
+
+import net.minecraft.data.PackOutput;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import net.neoforged.neoforge.common.data.SoundDefinition;
+import net.neoforged.neoforge.common.data.SoundDefinitionsProvider;
+import velrondevs.mocreaturesrevived.MoCreaturesRevived;
+
+/** sounds.json, con los mismos eventos y archivos que el original. */
+public class MoCSoundProvider extends SoundDefinitionsProvider {
+
+    /** "evento:archivo1,archivo2..."; los eventos con un solo archivo del mismo nombre van sin lista. */
+    private static final String[] EVENTS = {
+            "appear",
+            "appearmagic",
+            "armoroff",
+            "armorput",
+            "beardeath",
+            "beargrunt:beargrunt1,beargrunt2,beargrunt3,beargrunt4,beargrunt5",
+            "bearhurt:bearhurt1,bearhurt2",
+            "bee:bee1,bee2,bee3",
+            "beeupset",
+            "birdblack:birdblack1,birdblack2,birdblack3",
+            "birdblue:birdblue1,birdblue2,birdblue3,birdblue4",
+            "birdgreen:birdgreen1,birdgreen2,birdgreen3",
+            "birdred:birdred1,birdred2,birdred3,birdred4,birdred5",
+            "birdwhite",
+            "birdyellow:birdyellow1,birdyellow2,birdyellow3,birdyellow4,birdyellow5",
+            "cricket",
+            "cricketfly",
+            "crocdying",
+            "crocgrunt:crocgrunt1,crocgrunt2,crocgrunt3",
+            "crochurt:crochurt1,crochurt2,crochurt3",
+            "crocjawsnap:crocjawsnap1,crocjawsnap2",
+            "crocresting:crocresting1,crocresting2",
+            "crocroll",
+            "cub",
+            "cubdying",
+            "cubgrunt:cubgrunt1,cubgrunt2,cubgrunt3,cubgrunt4,cubgrunt5",
+            "cubhurt:cubhurt1,cubhurt2,cubhurt3",
+            "deerbgrunt",
+            "deerdying",
+            "deerfgrunt",
+            "deerhurt",
+            "destroy",
+            "dolphin:dolphin1,dolphin2,dolphin3,dolphin4,dolphin5,dolphin6",
+            "dolphindying:dolphindying1,dolphindying2,dolphindying3",
+            "dolphinhurt:dolphinhurt1,dolphinhurt2",
+            "dolphinupset",
+            "donkeydying",
+            "donkeygrunt:donkeygrunt1,donkeygrunt2",
+            "donkeyhurt",
+            "dragonfly",
+            "drinking",
+            "duck:duck1,duck2,duck3",
+            "duckhurt:duckhurt1,duckhurt2",
+            "duckplop",
+            "eating",
+            "elephantcalf:elephantcalf1,elephantcalf2",
+            "elephantdying",
+            "elephantgrunt:elephantgrunt1,elephantgrunt2,elephantgrunt3,elephantgrunt4,elephantgrunt5,elephantgrunt6,elephantgrunt7,elephantgrunt8",
+            "elephanthurt:elephanthurt1,elephanthurt2",
+            "firefly",
+            "fly",
+            "foxcall:foxcall1,foxcall2,foxcall3,foxcall4,foxcall5",
+            "foxdying",
+            "foxhurt:foxhurt1,foxhurt2",
+            "goatdigg",
+            "goatdying",
+            "goateating",
+            "goatfemale",
+            "goatgrunt",
+            "goathurt",
+            "goatkid",
+            "goatsmack",
+            "golemattach",
+            "golemdying",
+            "golemexplode",
+            "golemgrunt:golemgrunt1,golemgrunt2",
+            "golemhurt",
+            "golemshoot:golemshoot1,golemshoot2",
+            "golemwalk",
+            "horsedying",
+            "horsedyingghost",
+            "horsedyingundead",
+            "horsegrunt:horsegrunt1,horsegrunt2,horsegrunt3",
+            "horsegruntghost:horsegruntghost1,horsegruntghost2,horsegruntghost3",
+            "horsegruntundead:horsegruntundead1,horsegruntundead2",
+            "horsehurt:horsehurt1,horsehurt2",
+            "horsehurtghost",
+            "horsehurtundead",
+            "horsemad",
+            "horsemadghost",
+            "horsemadundead",
+            "kittendying",
+            "kittengrunt",
+            "kittenhurt:kittenhurt1,kittenhurt2",
+            "kittydying:kittydying1,kittydying2",
+            "kittyeatingf",
+            "kittyeatingm",
+            "kittyfood:kittyfood1,kittyfood2,kittyfood3,kittyfood4",
+            "kittygrunt:kittygrunt1,kittygrunt2",
+            "kittyhurt:kittyhurt1,kittyhurt2,kittyhurt3",
+            "kittypurr:kittypurr1,kittypurr2",
+            "kittytrapped",
+            "kittyupset:kittyupset1,kittyupset2,kittyupset3",
+            "liondeath",
+            "liongrunt:liongrunt1,liongrunt2,liongrunt3",
+            "lionhurt:lionhurt1,lionhurt2,lionhurt3,lionhurt4",
+            "micedying:micedying1,micedying2",
+            "micegrunt:micegrunt1,micegrunt2,micegrunt3",
+            "micehurt:micehurt1,micehurt2,micehurt3",
+            "ogre:ogre1,ogre2,ogre3",
+            "ogredying",
+            "ogrehurt",
+            "ostrichchick",
+            "ostrichdying",
+            "ostrichgrunt:ostrichgrunt1,ostrichgrunt2",
+            "ostrichhurt:ostrichhurt1,ostrichhurt2",
+            "pegasus",
+            "pouringfood",
+            "pouringmilk",
+            "rabbitdeath",
+            "rabbithurt:rabbithurt1,rabbithurt2",
+            "rabbitland",
+            "rabbitlift",
+            "raccoondying",
+            "raccoongrunt:raccoongrunt1,raccoongrunt2,raccoongrunt3,raccoongrunt4",
+            "raccoonhurt:raccoonhurt1,raccoonhurt2",
+            "ratdying",
+            "ratgrunt:ratgrunt1,ratgrunt2,ratgrunt3,ratgrunt4",
+            "rathurt:rathurt1,rathurt2",
+            "roping",
+            "scorpionclaw",
+            "scorpiondying",
+            "scorpiongrunt:scorpiongrunt1,scorpiongrunt2,scorpiongrunt3,scorpiongrunt4",
+            "scorpionhurt",
+            "scorpionsting:scorpionsting1,scorpionsting2",
+            "snakedying",
+            "snakehiss:snakehiss1,snakehiss2",
+            "snakehurt",
+            "snakerattle:snakerattle1,snakerattle2",
+            "snakesnap",
+            "snakeswim",
+            "snakeupset:snakeupset1,snakeupset2",
+            "transform",
+            "turkey:turkey1,turkey2",
+            "turkeyhurt",
+            "turtledying",
+            "turtlehissing",
+            "turtlehurt",
+            "vanish",
+            "werehumandying:werehumandying1,werehumandying2",
+            "werehumanhurt:werehumanhurt1,werehumanhurt2",
+            "weretransform:weretransform1,weretransform2,weretransform3",
+            "werewolfdying:werewolfdying1,werewolfdying2",
+            "werewolfgrunt:werewolfgrunt1,werewolfgrunt2,werewolfgrunt3,werewolfgrunt4",
+            "werewolfhurt:werewolfhurt1,werewolfhurt2",
+            "whip",
+            "wingflap",
+            "wolfdeath",
+            "wolfgrunt:wolfgrunt1,wolfgrunt2,wolfgrunt3",
+            "wolfhurt:wolfhurt1,wolfhurt2",
+            "wraith:wraith1,wraith2,wraith3",
+            "wraithdying:wraithdying1,wraithdying2",
+            "wraithhurt:wraithhurt1,wraithhurt2",
+            "wyverndying",
+            "wyverngrunt:wyverngrunt1,wyverngrunt2,wyverngrunt3,wyverngrunt4,wyverngrunt5",
+            "wyvernhurt:wyvernhurt1,wyvernhurt2",
+            "wyvernpoisoning",
+            "wyvernwingflap",
+            "zebragrunt:zebragrunt1,zebragrunt2",
+            "zebrahurt",
+
+    };
+
+    public MoCSoundProvider(PackOutput output, ExistingFileHelper existingFileHelper) {
+        super(output, MoCreaturesRevived.MOD_ID, existingFileHelper);
+    }
+
+    @Override
+    public void registerSounds() {
+        for (String line : EVENTS) {
+            int separator = line.indexOf(':');
+            String event = separator < 0 ? line : line.substring(0, separator);
+            String files = separator < 0 ? line : line.substring(separator + 1);
+            SoundDefinition definition = SoundDefinition.definition();
+            for (String file : files.split(",")) {
+                definition.with(sound(MoCreaturesRevived.id(file)));
+            }
+            add(MoCreaturesRevived.id(event), definition);
+        }
+        add(MoCreaturesRevived.id("eggvendorvoice"), SoundDefinition.definition()
+                .with(sound(MoCreaturesRevived.id("echo_voice")).stream()));
+        add(MoCreaturesRevived.id("shuffling"), SoundDefinition.definition()
+                .with(sound(MoCreaturesRevived.id("music/shuffling")).stream()));
+    }
+}
