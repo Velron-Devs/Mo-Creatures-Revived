@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "mocreaturesrevived:saddle",
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "X": "minecraft:saddle"
+  },
+  "pattern": [
+    " X ",
+    " # "
+  ],
+  "result": {
+    "id": "mocreaturesrevived:horsesaddle"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "attributes": {
+    "minecraft:visual/fog_color": "#000f0b",
+    "minecraft:visual/sky_color": "#000000",
+    "minecraft:visual/water_fog_color": "#050533"
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [
+      "mocreaturesrevived:wyvern_water_lake",
+      "mocreaturesrevived:wyvern_lava_lake",
+      "mocreaturesrevived:wyvern_lava_lake_high"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "mocreaturesrevived:wyvern_big_tree",
+      "mocreaturesrevived:wyvern_tall_grass",
+      "mocreaturesrevived:wyvern_brown_mushroom",
+      "mocreaturesrevived:wyvern_red_mushroom",
+      "mocreaturesrevived:wyvern_vines"
+    ],
+    [
+      "mocreaturesrevived:wyvern_portal"
+    ]
+  ],
+  "has_precipitation": false,
+  "temperature": 0.5
+}

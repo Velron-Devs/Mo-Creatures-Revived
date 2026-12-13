@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "ingredient": "mocreaturesrevived:crabraw",
+  "result": {
+    "id": "mocreaturesrevived:crabcooked"
+  }
+}

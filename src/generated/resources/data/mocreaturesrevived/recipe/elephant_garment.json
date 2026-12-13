@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "minecraft:yellow_wool",
+    "M": "mocreaturesrevived:medallion",
+    "P": "minecraft:pink_dye",
+    "R": "minecraft:red_wool",
+    "S": "minecraft:lime_dye",
+    "X": "minecraft:blue_wool",
+    "Y": "minecraft:yellow_dye"
+  },
+  "pattern": [
+    "PYS",
+    "RMR",
+    "X#X"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:elephantgarment"
+  }
+}

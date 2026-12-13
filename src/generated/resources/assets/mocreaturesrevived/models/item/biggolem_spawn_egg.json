@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mocreaturesrevived:item/biggolem_spawn_egg"
+  }
+}

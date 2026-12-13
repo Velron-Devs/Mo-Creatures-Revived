@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "mocreaturesrevived:fur"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "mocreaturesrevived:fur"
+      }
+    ]
+  }
+}

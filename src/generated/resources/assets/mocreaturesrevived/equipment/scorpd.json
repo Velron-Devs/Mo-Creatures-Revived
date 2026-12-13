@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "mocreaturesrevived:scorpd"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "mocreaturesrevived:scorpd"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mocreaturesrevived:block/rock_ogre_lair"
+  }
+}

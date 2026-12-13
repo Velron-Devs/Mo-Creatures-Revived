@@ -1,0 +1,14 @@
+{
+  "cost": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "extra_cost": {
+    "count": 4,
+    "id": "minecraft:diamond"
+  },
+  "max_uses": 1,
+  "result": {
+    "id": "mocreaturesrevived:biggolem_spawn_egg"
+  }
+}

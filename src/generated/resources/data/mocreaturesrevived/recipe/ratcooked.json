@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "ingredient": "mocreaturesrevived:ratraw",
+  "result": {
+    "id": "mocreaturesrevived:ratcooked"
+  }
+}

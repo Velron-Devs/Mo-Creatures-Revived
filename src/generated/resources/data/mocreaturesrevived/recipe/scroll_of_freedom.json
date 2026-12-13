@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "mocreaturesrevived:scrolloffreedom",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:feather",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:scrolloffreedom"
+  }
+}

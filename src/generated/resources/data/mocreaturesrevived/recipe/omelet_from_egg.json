@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "ingredient": "minecraft:egg",
+  "result": {
+    "id": "mocreaturesrevived:omelet"
+  }
+}

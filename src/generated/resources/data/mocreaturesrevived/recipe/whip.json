@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "mocreaturesrevived:bigcatclaw",
+    "X": "minecraft:leather",
+    "Z": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "#X#",
+    "X X",
+    "# Z"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:whip"
+  }
+}

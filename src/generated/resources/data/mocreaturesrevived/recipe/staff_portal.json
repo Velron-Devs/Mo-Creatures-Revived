@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "mocreaturesrevived:unicornhorn",
+    "X": "minecraft:ender_eye",
+    "Z": "minecraft:blaze_rod"
+  },
+  "pattern": [
+    "  X",
+    " # ",
+    "Z  "
+  ],
+  "result": {
+    "id": "mocreaturesrevived:staffportal"
+  }
+}

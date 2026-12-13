@@ -1,0 +1,12 @@
+{
+  "cost": {
+    "count": 16,
+    "id": "minecraft:emerald"
+  },
+  "level": 4,
+  "max_uses": 3,
+  "result": {
+    "id": "mocreaturesrevived:amuletbone"
+  },
+  "xp": 15
+}

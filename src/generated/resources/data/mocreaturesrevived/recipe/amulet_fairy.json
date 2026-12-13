@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "mocreaturesrevived:amuletfairy",
+  "key": {
+    "#": "minecraft:blaze_powder",
+    "X": "minecraft:gold_nugget",
+    "Z": "mocreaturesrevived:unicornhorn"
+  },
+  "pattern": [
+    "#X#",
+    "XZX",
+    "#X#"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:amuletfairy"
+  }
+}
