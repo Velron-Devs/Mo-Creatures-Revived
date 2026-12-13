@@ -1,0 +1,10 @@
+{
+  "cost": {
+    "count": 36,
+    "id": "minecraft:emerald"
+  },
+  "max_uses": 1,
+  "result": {
+    "id": "mocreaturesrevived:ent_spawn_egg"
+  }
+}

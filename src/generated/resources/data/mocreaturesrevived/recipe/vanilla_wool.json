@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "mocreaturesrevived:fur"
+  ],
+  "result": {
+    "id": "minecraft:white_wool"
+  }
+}

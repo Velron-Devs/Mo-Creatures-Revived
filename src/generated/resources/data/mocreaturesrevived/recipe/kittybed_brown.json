@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "mocreaturesrevived:kittybed",
+  "key": {
+    "#": "minecraft:brown_wool",
+    "X": "minecraft:oak_planks",
+    "Z": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "#X#",
+    "X X",
+    "# Z"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:kittybed_brown"
+  }
+}

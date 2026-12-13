@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "mocreaturesrevived:block/dirt_ogre_lair",
+    "side": "mocreaturesrevived:block/log_side_ogre_lair",
+    "top": "mocreaturesrevived:block/log_top_ogre_lair"
+  }
+}

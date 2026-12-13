@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:match_tool",
+          "predicate": {
+            "items": "minecraft:shears"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mocreaturesrevived:moctallgrass_ogre_lair"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "mocreaturesrevived:blocks/moctallgrass_ogre_lair"
+}

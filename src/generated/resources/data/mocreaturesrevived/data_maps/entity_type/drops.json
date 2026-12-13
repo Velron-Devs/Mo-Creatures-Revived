@@ -1,0 +1,3493 @@
+{
+  "values": {
+    "mocreaturesrevived:anchovy": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 80,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:angelfish": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 81,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:angler": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 82,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:bass": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 72,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:bird": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:feather",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:blackbear": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:hide",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:boar": {
+      "drops": [
+        {
+          "chance": 0.5,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:porkchop",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 0.5,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:hide",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:bunny": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:caveogre": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:diamond",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:clownfish": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 83,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:cod": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 71,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:crab": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:crabraw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:crocodile": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:reptilehide",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:deer": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:fur",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:dolphin": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:cod",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net_tamed"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:duck": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:feather",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:elephant": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:hide",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:elephantharness",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:elephantgarment",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:elephanthowdah",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:mammothplatform",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:elephantchest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:tuskswood",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:tusksiron",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:tusksdiamond",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:ent": {
+      "drops": [
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_oak"
+          ],
+          "item": "minecraft:oak_log",
+          "max": 15,
+          "min": 4
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_birch"
+          ],
+          "item": "minecraft:birch_log",
+          "max": 15,
+          "min": 4
+        },
+        {
+          "chance": 0.33333334,
+          "item": "minecraft:stick",
+          "max": 15,
+          "min": 4
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_oak"
+          ],
+          "item": "minecraft:oak_sapling",
+          "max": 15,
+          "min": 4
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_birch"
+          ],
+          "item": "minecraft:birch_sapling",
+          "max": 15,
+          "min": 4
+        }
+      ]
+    },
+    "mocreaturesrevived:fireogre": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:heartfire",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:fishy": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 1,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 2,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 3,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 4,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 5,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 6,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 7,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 8,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 9,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 0.3,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 10,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:flamewraith": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:redstone",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:fox": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:fur",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:goat": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:leather",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "milking"
+          ],
+          "item": "minecraft:milk_bucket",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:goldfish": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 84,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:greenogre": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:obsidian",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:grizzlybear": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:hide",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:hellrat": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "minecraft:redstone",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:hippotang": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 85,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:horsemob": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_skeleton",
+            "looting"
+          ],
+          "item": "minecraft:bone",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_undead",
+            "looting"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "minecraft:rotten_flesh",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_undead",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:heartundead",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_bat",
+            "looting"
+          ],
+          "factors": [
+            "bat_rare"
+          ],
+          "item": "mocreaturesrevived:heartdarkness",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_bat",
+            "looting"
+          ],
+          "factors": [
+            "not_bat_rare"
+          ],
+          "item": "minecraft:leather",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_nightmare",
+            "in_nether",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:heartfire",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_nightmare",
+            "looting"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "minecraft:leather",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:jellyfish": {
+      "drops": [
+        {
+          "chance": 0.5,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:slime_ball",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:kitty": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:komododragon": {
+      "drops": [
+        {
+          "chance": 0.2,
+          "conditions": [
+            "komodo_adult"
+          ],
+          "egg_type": 33,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 1
+        },
+        {
+          "chance": 0.8,
+          "conditions": [
+            "komodo_hide"
+          ],
+          "item": "mocreaturesrevived:reptilehide",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:leoger": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:leopard": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:liard": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:liger": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:lion": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:lither": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:maggot": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:slime_ball",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:manderin": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 86,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:mantaray": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:manticore": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_nether"
+          ],
+          "egg_type": 62,
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_nether",
+            "looting"
+          ],
+          "factors": [
+            "not_rare",
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingnether",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_nether",
+            "looting"
+          ],
+          "factors": [
+            "not_rare",
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitinnether",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_cave"
+          ],
+          "egg_type": 63,
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_cave",
+            "looting"
+          ],
+          "factors": [
+            "not_rare",
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingcave",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_cave",
+            "looting"
+          ],
+          "factors": [
+            "not_rare",
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitinblack",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_frost"
+          ],
+          "egg_type": 64,
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_frost",
+            "looting"
+          ],
+          "factors": [
+            "not_rare",
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingfrost",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_frost",
+            "looting"
+          ],
+          "factors": [
+            "not_rare",
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitinfrost",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_dirt"
+          ],
+          "egg_type": 65,
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_dirt",
+            "looting"
+          ],
+          "factors": [
+            "not_rare",
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingdirt",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_dirt",
+            "looting"
+          ],
+          "factors": [
+            "not_rare",
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitin",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:manticorepet": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:mole": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:fur",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:mouse": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:wheat_seeds",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:ostrich": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "ostrich_meat",
+            "looting"
+          ],
+          "item": "mocreaturesrevived:ostrichraw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_unicorn",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:unicornhorn",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_nether",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:heartfire",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_dark",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:heartdarkness",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_undead",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:heartundead",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_undead",
+            "looting"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "minecraft:rotten_flesh",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "laid_egg"
+          ],
+          "egg_type": 31,
+          "factors": [
+            "ostrich_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:pandabear": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:hide",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:panthard": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:panther": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:panthger": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:petscorpion": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "young",
+            "looting"
+          ],
+          "item": "minecraft:string",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_dirt",
+            "adult",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingdirt",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_dirt",
+            "adult",
+            "looting"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitin",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_cave",
+            "adult",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingcave",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_cave",
+            "adult",
+            "looting"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitinblack",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_nether",
+            "adult",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingnether",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_nether",
+            "adult",
+            "looting"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitinnether",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_frost",
+            "adult",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingfrost",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_frost",
+            "adult",
+            "looting"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitinfrost",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_undead",
+            "adult",
+            "looting"
+          ],
+          "item": "minecraft:rotten_flesh",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "essence_darkness",
+            "egg_of_variant"
+          ],
+          "egg_type": 41,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "essence_darkness",
+            "egg_of_variant"
+          ],
+          "egg_type": 42,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "essence_darkness",
+            "egg_of_variant"
+          ],
+          "egg_type": 43,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "essence_darkness",
+            "egg_of_variant"
+          ],
+          "egg_type": 44,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "essence_darkness",
+            "egg_of_variant"
+          ],
+          "egg_type": 45,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:piranha": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 90,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:raccoon": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:fur",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:rat": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:ratraw",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:salmon": {
+      "drops": [
+        {
+          "chance": 0.7,
+          "item": "minecraft:cod",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.3,
+          "egg_type": 70,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:scorpion": {
+      "drops": [
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "young",
+            "killed_by_player"
+          ],
+          "item": "minecraft:string",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_dirt",
+            "adult",
+            "killed_by_player"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingdirt",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_dirt",
+            "adult",
+            "killed_by_player"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitin",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_cave",
+            "adult",
+            "killed_by_player"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingcave",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_cave",
+            "adult",
+            "killed_by_player"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitinblack",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_nether",
+            "adult",
+            "killed_by_player"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingnether",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_nether",
+            "adult",
+            "killed_by_player"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitinnether",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_frost",
+            "adult",
+            "killed_by_player"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:scorpstingfrost",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.33333334,
+          "conditions": [
+            "variant_frost",
+            "adult",
+            "killed_by_player"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "mocreaturesrevived:chitinfrost",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:shark": {
+      "drops": [
+        {
+          "chance": 0.9,
+          "item": "mocreaturesrevived:sharkteeth",
+          "max": 3,
+          "min": 1
+        },
+        {
+          "chance": 0.1,
+          "conditions": [
+            "not_peaceful",
+            "age_over_150"
+          ],
+          "egg_type": 11,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net_tamed"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:silverskeleton": {
+      "drops": [
+        {
+          "chance": 0.1,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:silversword",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 0.9,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:bone",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:snail": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:slime_ball",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:snake": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "snake_adult",
+            "egg_of_variant"
+          ],
+          "egg_type": 21,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "snake_adult",
+            "egg_of_variant"
+          ],
+          "egg_type": 22,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "snake_adult",
+            "egg_of_variant"
+          ],
+          "egg_type": 23,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "snake_adult",
+            "egg_of_variant"
+          ],
+          "egg_type": 24,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "snake_adult",
+            "egg_of_variant"
+          ],
+          "egg_type": 25,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "snake_adult",
+            "egg_of_variant"
+          ],
+          "egg_type": 26,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "snake_adult",
+            "egg_of_variant"
+          ],
+          "egg_type": 27,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "snake_adult",
+            "egg_of_variant"
+          ],
+          "egg_type": 28,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:stingray": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_fish_net"
+          ],
+          "item": "mocreaturesrevived:fishnetfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:tiger": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bigcatclaw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_medallion"
+          ],
+          "item": "mocreaturesrevived:medallion",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:turkey": {
+      "drops": [
+        {
+          "chance": 0.5,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:turkeyraw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 0.5,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:feather",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:turtle": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "turtle_unnamed",
+            "looting"
+          ],
+          "item": "mocreaturesrevived:turtleraw",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "named_donatello",
+            "looting"
+          ],
+          "item": "mocreaturesrevived:bo",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "named_leonardo",
+            "looting"
+          ],
+          "item": "mocreaturesrevived:katana",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "named_rafael",
+            "looting"
+          ],
+          "item": "mocreaturesrevived:sai",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "named_michelangelo",
+            "looting"
+          ],
+          "item": "mocreaturesrevived:nunchaku",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:werewolf": {
+      "drops": [
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "human_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:wooden_shovel",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "human_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:wooden_axe",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "human_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:wooden_sword",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "human_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:wooden_hoe",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "human_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:wooden_pickaxe",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.5833333,
+          "conditions": [
+            "human_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:stick",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:iron_hoe",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:iron_shovel",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:iron_axe",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:iron_pickaxe",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:iron_sword",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:stone_hoe",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:stone_shovel",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:stone_axe",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:stone_pickaxe",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.083333336,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:stone_sword",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 0.16666667,
+          "conditions": [
+            "wolf_form",
+            "two_rolls"
+          ],
+          "item": "minecraft:golden_apple",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:wildhorse": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "horse_leather",
+            "looting"
+          ],
+          "item": "minecraft:leather",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_pegasus",
+            "looting"
+          ],
+          "item": "minecraft:feather",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_skeleton",
+            "looting"
+          ],
+          "item": "minecraft:bone",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_ghost",
+            "looting"
+          ],
+          "item": "minecraft:ghast_tear",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_unicorn_fairy",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:unicornhorn",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_nightmare",
+            "in_nether",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:heartfire",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_bat",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:heartdarkness",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_undead",
+            "looting"
+          ],
+          "factors": [
+            "rare"
+          ],
+          "item": "mocreaturesrevived:heartundead",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "variant_undead",
+            "looting"
+          ],
+          "factors": [
+            "not_rare"
+          ],
+          "item": "minecraft:rotten_flesh",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:iron_horse_armor",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:golden_horse_armor",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:diamond_horse_armor",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsearmorcrystal",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_horse_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_horse_bone"
+          ],
+          "item": "mocreaturesrevived:amuletbonefull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_horse_fairy"
+          ],
+          "item": "mocreaturesrevived:amuletfairyfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_horse_pegasus"
+          ],
+          "item": "mocreaturesrevived:amuletpegasusfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "zebra_record"
+          ],
+          "item": "mocreaturesrevived:recordshuffle",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:wildpolarbear": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:hide",
+          "max": 2,
+          "min": 0
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    },
+    "mocreaturesrevived:wraith": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "minecraft:gunpowder",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:wwolf": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "looting"
+          ],
+          "item": "mocreaturesrevived:fur",
+          "max": 2,
+          "min": 0
+        }
+      ]
+    },
+    "mocreaturesrevived:wyvern": {
+      "drops": [
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 50,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 51,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 52,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 53,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 54,
+          "factors": [
+            "mother_wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 55,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 56,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 57,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 58,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 59,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 60,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "egg_of_variant"
+          ],
+          "egg_type": 61,
+          "factors": [
+            "wyvern_egg"
+          ],
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "mocreaturesrevived:horsesaddle",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:chest",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:iron_horse_armor",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:golden_horse_armor",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "returns_equipment"
+          ],
+          "item": "minecraft:diamond_horse_armor",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_pet_amulet"
+          ],
+          "item": "mocreaturesrevived:petamuletfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "capture_ghost"
+          ],
+          "item": "mocreaturesrevived:amuletghostfull",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "essence_light",
+            "egg_of_variant"
+          ],
+          "egg_type": 50,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "essence_light",
+            "egg_of_variant"
+          ],
+          "egg_type": 51,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "essence_light",
+            "egg_of_variant"
+          ],
+          "egg_type": 52,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "chance": 1.0,
+          "conditions": [
+            "essence_light",
+            "egg_of_variant"
+          ],
+          "egg_type": 53,
+          "item": "mocreaturesrevived:mocegg",
+          "max": 1,
+          "min": 1
+        }
+      ]
+    }
+  }
+}

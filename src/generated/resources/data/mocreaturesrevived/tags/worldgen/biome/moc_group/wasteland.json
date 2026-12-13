@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "#c:is_wasteland",
+      "required": false
+    },
+    "minecraft:snowy_plains",
+    "minecraft:ice_spikes"
+  ]
+}

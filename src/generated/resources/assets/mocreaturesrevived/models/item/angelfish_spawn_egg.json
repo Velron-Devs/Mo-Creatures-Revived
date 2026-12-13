@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mocreaturesrevived:item/angelfish_spawn_egg"
+  }
+}

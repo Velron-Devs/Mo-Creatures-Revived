@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "minecraft:egg",
+  "result": {
+    "id": "mocreaturesrevived:omelet"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "mocreaturesrevived:wyvern_lair",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "mocreaturesrevived:wyvernbiome"
+    },
+    "settings": "mocreaturesrevived:wyvern_lair"
+  }
+}

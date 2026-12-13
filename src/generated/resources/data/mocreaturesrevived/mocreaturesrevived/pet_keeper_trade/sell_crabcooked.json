@@ -1,0 +1,12 @@
+{
+  "cost": {
+    "count": 3,
+    "id": "minecraft:emerald"
+  },
+  "level": 2,
+  "result": {
+    "count": 3,
+    "id": "mocreaturesrevived:crabcooked"
+  },
+  "xp": 5
+}

@@ -1,0 +1,11 @@
+{
+  "cost": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  },
+  "level": 1,
+  "result": {
+    "count": 6,
+    "id": "mocreaturesrevived:sugarlump"
+  }
+}

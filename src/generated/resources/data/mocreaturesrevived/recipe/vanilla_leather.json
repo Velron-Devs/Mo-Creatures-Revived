@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "mocreaturesrevived:hide"
+  ],
+  "result": {
+    "id": "minecraft:leather"
+  }
+}

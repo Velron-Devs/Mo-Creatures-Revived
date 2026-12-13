@@ -1,0 +1,16 @@
+{
+  "values": {
+    "mocreaturesrevived:mocleaf_ogre_lair": {
+      "chance": 0.3
+    },
+    "mocreaturesrevived:mocleaf_wyvern_lair": {
+      "chance": 0.3
+    },
+    "mocreaturesrevived:moctallgrass_ogre_lair": {
+      "chance": 0.3
+    },
+    "mocreaturesrevived:moctallgrass_wyvern_lair": {
+      "chance": 0.3
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "minecraft:string",
+    "X": "mocreaturesrevived:sharkteeth"
+  },
+  "pattern": [
+    " # ",
+    "X#X",
+    "#X#"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:fishnet"
+  }
+}

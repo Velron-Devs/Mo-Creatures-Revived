@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mocreaturesrevived:item/wwolf_spawn_egg"
+  }
+}
