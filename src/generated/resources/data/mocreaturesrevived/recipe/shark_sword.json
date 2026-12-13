@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "mocreaturesrevived:sharkteeth",
+    "X": "minecraft:stick"
+  },
+  "pattern": [
+    "#X#",
+    "#X#",
+    " X "
+  ],
+  "result": {
+    "id": "mocreaturesrevived:sharksword"
+  }
+}

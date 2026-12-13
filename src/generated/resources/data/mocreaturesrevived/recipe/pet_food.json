@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:cod",
+    "minecraft:porkchop"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mocreaturesrevived:petfood"
+  }
+}

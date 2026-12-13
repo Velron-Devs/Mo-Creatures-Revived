@@ -1,0 +1,11 @@
+{
+  "cost": {
+    "count": 6,
+    "id": "minecraft:slime_ball"
+  },
+  "level": 1,
+  "result": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 2
+}

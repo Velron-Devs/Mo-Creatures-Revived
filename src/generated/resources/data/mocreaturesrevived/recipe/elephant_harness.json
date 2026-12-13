@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:white_wool",
+    "R": "minecraft:iron_ingot",
+    "X": "mocreaturesrevived:hide"
+  },
+  "pattern": [
+    "X#X",
+    "R#R",
+    "X#X"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:elephantharness"
+  }
+}

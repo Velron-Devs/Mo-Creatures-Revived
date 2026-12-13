@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mocreaturesrevived:moclog_ogre_lair"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mocreaturesrevived:mocplank_ogre_lair"
+  }
+}

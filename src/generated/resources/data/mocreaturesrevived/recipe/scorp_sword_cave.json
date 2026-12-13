@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_sword",
+    "mocreaturesrevived:scorpstingcave",
+    "mocreaturesrevived:scorpstingcave",
+    "mocreaturesrevived:scorpstingcave"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:scorpswordcave"
+  }
+}

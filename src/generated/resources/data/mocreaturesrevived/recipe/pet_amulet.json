@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:diamond",
+    "X": "minecraft:gold_nugget"
+  },
+  "pattern": [
+    "X X",
+    " # ",
+    "X X"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:petamulet"
+  }
+}

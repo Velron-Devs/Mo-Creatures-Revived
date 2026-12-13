@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "mocreaturesrevived:block/tall_grass_wyvern_lair"
+  }
+}

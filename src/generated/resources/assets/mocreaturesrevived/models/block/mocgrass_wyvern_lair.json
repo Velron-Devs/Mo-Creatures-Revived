@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "mocreaturesrevived:block/dirt_wyvern_lair",
+    "side": "mocreaturesrevived:block/grass_side_wyvern_lair",
+    "top": "mocreaturesrevived:block/grass_top_wyvern_lair"
+  }
+}

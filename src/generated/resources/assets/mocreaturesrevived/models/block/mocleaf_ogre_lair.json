@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "mocreaturesrevived:block/leaves_ogre_lair"
+  }
+}

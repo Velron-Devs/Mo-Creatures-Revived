@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:blaze_powder",
+    "X": "minecraft:gold_nugget",
+    "Z": "minecraft:diamond"
+  },
+  "pattern": [
+    "#X#",
+    "XZX",
+    "#X#"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:amuletpegasus"
+  }
+}

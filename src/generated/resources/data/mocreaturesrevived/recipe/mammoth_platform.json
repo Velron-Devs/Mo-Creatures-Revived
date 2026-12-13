@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:lead",
+    "R": "minecraft:oak_planks",
+    "X": "minecraft:oak_log"
+  },
+  "pattern": [
+    "XRX",
+    "###",
+    "XRX"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:mammothplatform"
+  }
+}

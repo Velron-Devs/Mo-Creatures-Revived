@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_sword",
+    "mocreaturesrevived:scorpstingfrost",
+    "mocreaturesrevived:scorpstingfrost",
+    "mocreaturesrevived:scorpstingfrost"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:scorpswordfrost"
+  }
+}

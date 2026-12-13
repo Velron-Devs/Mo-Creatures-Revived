@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mocreaturesrevived:mocstone_ogre_lair"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "mocreaturesrevived:blocks/mocstone_ogre_lair"
+}

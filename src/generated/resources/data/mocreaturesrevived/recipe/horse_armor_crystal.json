@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:glass",
+    "X": "minecraft:diamond"
+  },
+  "pattern": [
+    "  X",
+    "#X#",
+    "X#X"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:horsearmorcrystal"
+  }
+}

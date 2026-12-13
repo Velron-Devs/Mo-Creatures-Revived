@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "minecraft:blaze_powder",
+    "Y": "mocreaturesrevived:heartfire",
+    "Z": "minecraft:glass_bottle"
+  },
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "result": {
+    "id": "mocreaturesrevived:essencefire"
+  }
+}

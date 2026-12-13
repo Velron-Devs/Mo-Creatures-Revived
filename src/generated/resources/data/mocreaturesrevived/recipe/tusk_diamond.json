@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:lead",
+    "X": "minecraft:diamond"
+  },
+  "pattern": [
+    "X  ",
+    "X# ",
+    "XXX"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:tusksdiamond"
+  }
+}

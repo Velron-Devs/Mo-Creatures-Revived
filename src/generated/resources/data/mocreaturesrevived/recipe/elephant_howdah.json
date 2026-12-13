@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:yellow_wool",
+    "R": "minecraft:red_wool",
+    "X": "minecraft:stick"
+  },
+  "pattern": [
+    "XRX",
+    "R#R",
+    "XRX"
+  ],
+  "result": {
+    "id": "mocreaturesrevived:elephanthowdah"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:leather",
+    "X": "minecraft:gold_ingot"
+  },
+  "pattern": [
+    "# #",
+    " X "
+  ],
+  "result": {
+    "id": "mocreaturesrevived:medallion"
+  }
+}

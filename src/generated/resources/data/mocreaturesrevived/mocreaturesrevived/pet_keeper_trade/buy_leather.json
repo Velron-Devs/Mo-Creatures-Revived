@@ -1,0 +1,11 @@
+{
+  "cost": {
+    "count": 8,
+    "id": "minecraft:leather"
+  },
+  "level": 1,
+  "result": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 2
+}

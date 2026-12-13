@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "minecraft:rotten_flesh",
+    "Y": "mocreaturesrevived:heartundead",
+    "Z": "minecraft:glass_bottle"
+  },
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "result": {
+    "id": "mocreaturesrevived:essenceundead"
+  }
+}
