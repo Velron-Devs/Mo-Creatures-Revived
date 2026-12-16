@@ -9,6 +9,7 @@ import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.data.worldgen.placement.PlacementUtils;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.BiomeGenerationSettings;
@@ -47,6 +48,7 @@ import net.minecraft.world.level.levelgen.placement.HeightmapPlacement;
 import net.minecraft.world.level.levelgen.placement.InSquarePlacement;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import net.minecraft.world.level.levelgen.placement.PlacementModifier;
+import net.minecraft.world.level.levelgen.placement.RandomOffsetPlacement;
 import net.minecraft.world.level.levelgen.placement.RarityFilter;
 import net.minecraft.world.level.levelgen.synth.BlendedNoise;
 import velrondevs.mocreaturesrevived.MoCreaturesRevived;
@@ -158,8 +160,11 @@ public final class MoCWyvernLairData {
                 CountPlacement.of(5), spread, surface, biome);
         register(context, features, MoCWorldgenKeys.RED_MUSHROOM_PLACED, MoCWorldgenKeys.RED_MUSHROOM,
                 CountPlacement.of(2), spread, surface, biome);
+        // El lago ocupa 16x16 desde el origen: sin el desplazamiento de -8 sus consultas de bioma (para el
+        // hielo) llegan a 2 chunks de distancia y WorldGenRegion lanza "Requested chunk unavailable".
+        PlacementModifier lakeCentre = RandomOffsetPlacement.of(ConstantInt.of(-8), ConstantInt.of(0));
         register(context, features, MoCWorldgenKeys.WATER_LAKE_PLACED, MoCWorldgenKeys.WATER_LAKE,
-                RarityFilter.onAverageOnceEvery(2), spread,
+                RarityFilter.onAverageOnceEvery(2), spread, lakeCentre,
                 HeightRangePlacement.uniform(bottom, VerticalAnchor.absolute(127)), downToSolid(), biome);
         register(context, features, MoCWorldgenKeys.LAVA_LAKE_PLACED, MoCWorldgenKeys.LAVA_LAKE,
                 RarityFilter.onAverageOnceEvery(8), spread,
