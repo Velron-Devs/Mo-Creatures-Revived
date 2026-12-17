@@ -11,6 +11,7 @@ import net.minecraft.data.worldgen.placement.PlacementUtils;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.util.ARGB;
+import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.attribute.BackgroundMusic;
 import net.minecraft.world.attribute.BedRule;
@@ -183,8 +184,9 @@ public final class MoCWyvernLairData {
                 patch(64, CountPlacement.of(5), spread, surface, biome));
         register(context, features, MoCWorldgenKeys.RED_MUSHROOM_PLACED, MoCWorldgenKeys.RED_MUSHROOM,
                 patch(64, CountPlacement.of(2), spread, surface, biome));
+        // El lago ocupa 16x16 desde el origen: sin el -8 sus consultas de bioma llegan a 2 chunks y WorldGenRegion falla.
         register(context, features, MoCWorldgenKeys.WATER_LAKE_PLACED, MoCWorldgenKeys.WATER_LAKE,
-                RarityFilter.onAverageOnceEvery(2), spread,
+                RarityFilter.onAverageOnceEvery(2), spread, RandomOffsetPlacement.of(ConstantInt.of(-8), ConstantInt.of(0)),
                 HeightRangePlacement.uniform(bottom, VerticalAnchor.absolute(127)), downToSolid(), biome);
         register(context, features, MoCWorldgenKeys.LAVA_LAKE_PLACED, MoCWorldgenKeys.LAVA_LAKE,
                 RarityFilter.onAverageOnceEvery(8), spread,
