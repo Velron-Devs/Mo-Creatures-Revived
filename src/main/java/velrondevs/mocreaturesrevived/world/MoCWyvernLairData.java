@@ -12,7 +12,6 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.util.ARGB;
-import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.attribute.BackgroundMusic;
 import net.minecraft.world.attribute.BedRule;
@@ -54,7 +53,6 @@ import net.minecraft.world.level.levelgen.placement.InSquarePlacement;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import net.minecraft.world.level.levelgen.placement.PlacementModifier;
 import net.minecraft.world.level.levelgen.placement.OffsetPlacement;
-import net.minecraft.world.level.levelgen.placement.RandomOffsetPlacement;
 import net.minecraft.world.level.levelgen.placement.RarityFilter;
 import net.minecraft.world.level.levelgen.placement.BlockPredicateFilter;
 import velrondevs.mocreaturesrevived.MoCreaturesRevived;
@@ -64,6 +62,8 @@ import velrondevs.mocreaturesrevived.world.feature.MoCPortalFeature;
 import velrondevs.mocreaturesrevived.world.feature.MoCTowerFeature;
 import velrondevs.mocreaturesrevived.world.feature.MoCVinesFeature;
 
+import com.google.gson.JsonObject;
+import com.mojang.serialization.JsonOps;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
@@ -199,7 +199,7 @@ public final class MoCWyvernLairData {
                 patch(64, CountPlacement.of(2), spread, surface, biome));
         // El lago ocupa 16x16 desde el origen: sin el -8 sus consultas de bioma llegan a 2 chunks y WorldGenRegion falla.
         register(context, features, MoCWorldgenKeys.WATER_LAKE_PLACED, MoCWorldgenKeys.WATER_LAKE,
-                RarityFilter.onAverageOnceEvery(2), spread, RandomOffsetPlacement.of(ConstantInt.of(-8), ConstantInt.of(0)),
+                RarityFilter.onAverageOnceEvery(2), spread, offset(-8, 0, -8),
                 HeightRangePlacement.uniform(bottom, VerticalAnchor.absolute(127)), downToSolid(), biome);
         register(context, features, MoCWorldgenKeys.LAVA_LAKE_PLACED, MoCWorldgenKeys.LAVA_LAKE,
                 RarityFilter.onAverageOnceEvery(8), spread,
@@ -207,6 +207,16 @@ public final class MoCWyvernLairData {
         register(context, features, MoCWorldgenKeys.LAVA_LAKE_HIGH_PLACED, MoCWorldgenKeys.LAVA_LAKE,
                 RarityFilter.onAverageOnceEvery(80), spread,
                 HeightRangePlacement.uniform(VerticalAnchor.absolute(63), VerticalAnchor.absolute(127)), downToSolid(), biome);
+    }
+
+    /** Desplazamiento fijo ("minecraft:offset", el antiguo "random_offset" de antes de 26.x), creado desde su codec. */
+    private static PlacementModifier offset(int x, int y, int z) {
+        JsonObject json = new JsonObject();
+        json.addProperty("type", "minecraft:offset");
+        json.addProperty("x", x);
+        json.addProperty("y", y);
+        json.addProperty("z", z);
+        return PlacementModifier.CODEC.parse(JsonOps.INSTANCE, json).getOrThrow();
     }
 
     /** Las antiguas "random_patch": varios intentos alrededor del punto elegido, solo en aire. */
