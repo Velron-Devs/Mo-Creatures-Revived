@@ -1,5 +1,19 @@
 # ⚡ Mo' Creatures Revived — Changelog
 
+## 🚀 [1.0.2-1.21.1] 20/12/2026
+
+ForgeRust compatibility
+
+### Additions
+
+### Fixes
+
+- Fixed Mo' Creatures being invisible when ForgeRust is installed.
+
+### Changes
+
+### Lineas de codigo cambiadas
+
 ## 🚀 [1.0.1-1.21.1] 16/12/2026
 
 Fix server crash on the Wyvern Lair

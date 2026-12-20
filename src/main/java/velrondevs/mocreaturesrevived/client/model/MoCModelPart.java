@@ -4,6 +4,8 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.core.Direction;
+import net.neoforged.fml.ModList;
+import velrondevs.mocreaturesrevived.compat.forgerust.ForgeRustCompat;
 
 import java.util.ArrayList;
 import java.util.EnumSet;
@@ -16,6 +18,8 @@ import java.util.Map;
  * igual que en el original.
  */
 public class MoCModelPart {
+
+    private static final boolean FORGERUST = ModList.get().isLoaded("forgerust");
 
     public float rotationPointX;
     public float rotationPointY;
@@ -33,7 +37,8 @@ public class MoCModelPart {
     private float textureWidth;
     private float textureHeight;
     private final List<ModelPart.Cube> cubes = new ArrayList<>();
-    private final ModelPart part = new ModelPart(this.cubes, Map.of());
+    /** Se crea en el primer dibujo, con las cajas ya puestas. */
+    private ModelPart part;
     private final List<MoCModelPart> childModels = new ArrayList<>();
 
     public MoCModelPart(MoCModel<?> model) {
@@ -61,6 +66,7 @@ public class MoCModelPart {
     public MoCModelPart addBox(float offX, float offY, float offZ, int width, int height, int depth, float scaleFactor) {
         this.cubes.add(new ModelPart.Cube(this.textureOffsetX, this.textureOffsetY, offX, offY, offZ, width, height, depth,
                 scaleFactor, scaleFactor, scaleFactor, this.mirror, this.textureWidth, this.textureHeight, EnumSet.allOf(Direction.class)));
+        this.part = null;
         return this;
     }
 
@@ -82,6 +88,9 @@ public class MoCModelPart {
     }
 
     void draw(PoseStack poseStack, VertexConsumer buffer, int packedLight, int packedOverlay, int color) {
+        if (this.part == null) {
+            this.part = FORGERUST ? ForgeRustCompat.createPart(this.cubes) : new ModelPart(this.cubes, Map.of());
+        }
         this.part.x = this.rotationPointX;
         this.part.y = this.rotationPointY;
         this.part.z = this.rotationPointZ;
